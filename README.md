@@ -45,14 +45,8 @@ int main()
     return 0;
 }
 # Output:
-Integer Literal: 10
-Size of Integer: 4 bytes
-Float Literal: 3.140000
-Size of Float: 4 bytes
-Character Literal: A
-Size of Character: 4 bytes
-String Literal: Hello C
-Size of String: 8 bytes
+<img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/ba5c7886-7512-4667-9e6d-dfa88a4a5a76" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -99,8 +93,8 @@ int main()
 }
 
 # Output:
-Value of PI = 3.141590
-Value of DAYS = 7
+<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/41e8deb4-c593-4695-ad76-71e82c24a2f3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -143,10 +137,8 @@ int main()
 }
 
 # Output:
-Integer value = 20
-Float value = 5.600000
-Double value = 25000.750000
-Character value = A
+<img width="1290" height="453" alt="WhatsApp Image 2026-12-19 at 12 08 21" src="https://github.com/user-attachments/assets/880402cc-7645-4a8c-a1c5-8eeb9c6841b4" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -225,21 +217,8 @@ int main()
 }
 
 # Output:
-Arithmetic Operations
-Addition = 12
-Subtraction = 8
-Multiplication = 20
-Division = 5
-Remainder = 0
+<img width="1433" height="673" alt="WhatsApp Image 2026-12-19 at 12 08 21 (1)" src="https://github.com/user-attachments/assets/d45e3da6-4ab1-4fcf-b1be-1f161e409e37" />
 
-Bitwise Operations
-AND = 2
-OR = 10
-XOR = 8
-Left Shift = 40
-Right Shift = 2
-NOT of a = -11
-NOT of b = -3
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -308,17 +287,8 @@ int main()
 }
 
 # Output:
-Enter a character: A
-Vowel
+<img width="1216" height="605" alt="WhatsApp Image 2026-12-19 at 12 08 21 (2)" src="https://github.com/user-attachments/assets/d7c99137-c35d-4d47-a1ac-b277d8eeed8a" />
 
-Enter a character: B
-Consonant
-
-Enter a character: 5
-Digit
-
-Enter a character: @
-Special Symbol
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
