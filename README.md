@@ -26,7 +26,52 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+# Ex.No:1
+  Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
+# Date : 
+# Aim:
+To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
+# Algorithm:
+### Step 1:
+  Start
+### Step 2: 
+  Include the standard input-output library: #include<stdio.h>.
+### Step 3: 
+  Inside the main() function, use printf() to display each literal along with its size in bytes using sizeof() :
+  
+   3.1 Integer literal (e.g., 10) using `%d`
+   
+   3.2 Float literal (e.g., 3.14) using `%f`
+   
+   3.3 Character literal (e.g., 'A') using `%c`
+   
+   3.4 String literal (e.g., "Hello C") using `%s`
+   
+### Step 4: 
+   Stop
+# Program:
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer literal: %d\n", 10);
+    printf("Size of integer: %lu bytes\n", sizeof(10));
+
+    printf("Float literal: %f\n", 3.14);
+    printf("Size of float: %lu bytes\n", sizeof(3.14f));
+
+    printf("Character literal: %c\n", 'A');
+    printf("Size of character: %lu bytes\n", sizeof('A'));
+
+    printf("String literal: %s\n", "Hello C");
+    printf("Size of string: %lu bytes\n", sizeof("Hello C"));
+
+    return 0;
+}
+
 # Output:
+<img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/83e7a151-d426-4464-b57e-ba7a72c80420" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +102,22 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Macro constant PI = %f\n", PI);
+    printf("Constant variable DAYS = %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/341341b9-377e-4a0a-b3a2-dc5da4b0d33c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +141,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int age = 18;
+    float height = 5.6;
+    double salary = 25000.75;
+    char grade = 'A';
+
+    printf("Integer value = %d\n", age);
+    printf("Float value = %f\n", height);
+    printf("Double value = %lf\n", salary);
+    printf("Character value = %c\n", grade);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/125322a6-ef24-46c3-bee2-2a7084a15a1f" />
+
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +199,47 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic Operations
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and remainder are not possible.\n");
+    }
+
+    // Bitwise Operations
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << b);
+    printf("Right Shift = %d\n", a >> b);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/072137df-39b7-4054-b610-d445cb8e531e" />
+<img width="1920" height="1080" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/60f69a03-4434-4d90-a32f-686ecee23f29" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +284,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+            printf("Vowel") : printf("Consonant")) :
+        printf("Special Symbol");
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/8ff4920c-c080-4643-9c05-b4e0d8a2ade0" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
